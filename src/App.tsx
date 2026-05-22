@@ -578,7 +578,7 @@ export default function App() {
           <p className="mt-6 text-sm uppercase tracking-[0.42em] text-[#8a7c9f]">
             School of Computer Applications
           </p>
-          <p className="mt-4 text-base text-[#5f536f]">Website Created by Aryan Raj ❤️</p>
+          <p className="mt-4 text-base text-[#5f536f]">Created by Aryan Raj(Mca)❤️</p>
           <p className="footer-typing mt-6 text-sm text-[#bc9650] sm:text-base" aria-live="polite">
             {typedText}
             <span className="typing-caret">|</span>
